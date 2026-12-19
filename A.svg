@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="486" viewBox="0 0 960 486" role="img" aria-labelledby="title desc" font-family="Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,Noto Sans KR,sans-serif" xml:lang="ko">
+  <title id="title">모의시험 합격률 · 가상 자료</title>
+  <desc id="desc">A1 세로축 0%~100%. A2 세로축 70%~100%. 1차 전체 200 중 150, 75%. 2차 전체 200 중 180, 90%.</desc>
+  <rect width="960" height="486" fill="#edf3f6" rx="20" />
+  <text x="32" y="45" fill="#162c43" text-anchor="start" font-size="27" font-weight="700">모의시험 합격률</text>
+  <text x="928" y="43" fill="#40556b" text-anchor="end" font-size="17" font-weight="500">가상 자료</text>
+  <g transform="translate(24 0)">
+    <rect y="70" width="448" height="394" fill="white" rx="14" />
+    <text x="24" y="107" fill="#036c72" text-anchor="start" font-size="24" font-weight="700">A1</text>
+    <text x="422" y="106" fill="#415770" text-anchor="end" font-size="18" font-weight="500">세로축  0–100%</text>
+    <text x="75" y="382" fill="#415770" text-anchor="end" font-size="17" font-weight="500">0%</text>
+    <line x1="88" x2="422" y1="376" y2="376" stroke="#718599" stroke-width="1.5" />
+    <text x="75" y="322" fill="#415770" text-anchor="end" font-size="17" font-weight="500">25%</text>
+    <line x1="88" x2="422" y1="316" y2="316" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="262" fill="#415770" text-anchor="end" font-size="17" font-weight="500">50%</text>
+    <line x1="88" x2="422" y1="256" y2="256" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="202" fill="#415770" text-anchor="end" font-size="17" font-weight="500">75%</text>
+    <line x1="88" x2="422" y1="196" y2="196" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="142" fill="#415770" text-anchor="end" font-size="17" font-weight="500">100%</text>
+    <line x1="88" x2="422" y1="136" y2="136" stroke="#d2dee5" stroke-width="1.5" />
+    <rect id="A1-0" x="123" width="98" y="196" height="180" fill="#036c72" />
+    <rect x="137" y="163" width="70" height="31" fill="white" />
+    <text x="172" y="186" fill="#036c72" text-anchor="middle" font-size="22" font-weight="700">75%</text>
+    <text x="172" y="408" fill="#162c43" text-anchor="middle" font-size="20" font-weight="700">1차</text>
+    <text x="172" y="438" fill="#40556b" text-anchor="middle" font-size="17" font-weight="500">150 / 200</text>
+    <rect id="A1-1" x="285" width="98" y="160" height="216" fill="#b34835" />
+    <rect x="299" y="127" width="70" height="31" fill="white" />
+    <text x="334" y="150" fill="#b34835" text-anchor="middle" font-size="22" font-weight="700">90%</text>
+    <text x="334" y="408" fill="#162c43" text-anchor="middle" font-size="20" font-weight="700">2차</text>
+    <text x="334" y="438" fill="#40556b" text-anchor="middle" font-size="17" font-weight="500">180 / 200</text>
+  </g>
+  <g transform="translate(488 0)">
+    <rect y="70" width="448" height="394" fill="white" rx="14" />
+    <text x="24" y="107" fill="#036c72" text-anchor="start" font-size="24" font-weight="700">A2</text>
+    <text x="422" y="106" fill="#415770" text-anchor="end" font-size="18" font-weight="500">세로축  70–100%</text>
+    <text x="75" y="382" fill="#415770" text-anchor="end" font-size="17" font-weight="500">70%</text>
+    <line x1="88" x2="422" y1="376" y2="376" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="342" fill="#415770" text-anchor="end" font-size="17" font-weight="500">75%</text>
+    <line x1="88" x2="422" y1="336" y2="336" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="302" fill="#415770" text-anchor="end" font-size="17" font-weight="500">80%</text>
+    <line x1="88" x2="422" y1="296" y2="296" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="262" fill="#415770" text-anchor="end" font-size="17" font-weight="500">85%</text>
+    <line x1="88" x2="422" y1="256" y2="256" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="222" fill="#415770" text-anchor="end" font-size="17" font-weight="500">90%</text>
+    <line x1="88" x2="422" y1="216" y2="216" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="182" fill="#415770" text-anchor="end" font-size="17" font-weight="500">95%</text>
+    <line x1="88" x2="422" y1="176" y2="176" stroke="#d2dee5" stroke-width="1.5" />
+    <text x="75" y="142" fill="#415770" text-anchor="end" font-size="17" font-weight="500">100%</text>
+    <line x1="88" x2="422" y1="136" y2="136" stroke="#d2dee5" stroke-width="1.5" />
+    <rect id="A2-0" x="123" width="98" y="336" height="40" fill="#036c72" />
+    <rect x="137" y="303" width="70" height="31" fill="white" />
+    <text x="172" y="326" fill="#036c72" text-anchor="middle" font-size="22" font-weight="700">75%</text>
+    <text x="172" y="408" fill="#162c43" text-anchor="middle" font-size="20" font-weight="700">1차</text>
+    <text x="172" y="438" fill="#40556b" text-anchor="middle" font-size="17" font-weight="500">150 / 200</text>
+    <rect id="A2-1" x="285" width="98" y="216" height="160" fill="#b34835" />
+    <rect x="299" y="183" width="70" height="31" fill="white" />
+    <text x="334" y="206" fill="#b34835" text-anchor="middle" font-size="22" font-weight="700">90%</text>
+    <text x="334" y="408" fill="#162c43" text-anchor="middle" font-size="20" font-weight="700">2차</text>
+    <text x="334" y="438" fill="#40556b" text-anchor="middle" font-size="17" font-weight="500">180 / 200</text>
+  </g>
+</svg>
